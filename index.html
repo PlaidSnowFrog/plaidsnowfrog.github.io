@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Riccardo Coco — Systems Programming Portfolio</title>
+  <meta name="description" content="Portfolio for a CODE Berlin application: a C++ memory allocator, a Rust shell, a Go package manager, a mini compiler, and open-source contributions.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.min.css">
+</head>
+<body>
+
+<header class="container">
+  <nav>
+    <ul>
+      <li><strong>Riccardo Coco</strong></li>
+    </ul>
+    <ul>
+      <li><a href="https://github.com/plaidsnowfrog">GitHub</a></li>
+      <li><a href="mailto:coco.riccardobg@gmail.com">Email</a></li>
+    </ul>
+  </nav>
+  <hgroup>
+    <h1>Riccardo Coco</h1>
+    <p>Systems programming, from the heap to the shell.</p>
+  </hgroup>
+</header>
+
+<main class="container">
+
+  <section aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Projects</h2>
+
+    <!-- 1. Memory allocator (C++) -->
+    <article>
+      <header>
+        <h3>Memory Allocator <small>&middot; work in progress</small></h3>
+      </header>
+      <p>A custom memory allocator in C++ built to understand how the heap really works: allocation strategies, free lists, alignment and fragmentation.</p>
+      <figure>
+        <!-- Replace with: <img src="assets/allocator.png" alt="Memory allocator output"> -->
+        <figcaption>Screenshot coming soon.</figcaption>
+      </figure>
+      <footer>
+        <a href="https://github.com/plaidsnowfrog/memory-allocator" role="button" class="secondary">Repository</a>
+      </footer>
+    </article>
+
+    <!-- 2. skysh (Rust shell) -->
+    <article>
+      <header>
+        <h3>skysh <small>&middot; shell in Rust</small></h3>
+      </header>
+      <p>A minimal Unix shell written in Rust for educational purposes — my first systems programming project. Parsing, fork/exec, pipes and builtins.</p>
+      <figure>
+        <!-- Replace with: <img src="assets/skysh-demo.gif" alt="skysh running commands"> -->
+        <img src="assets/skysh-demo.gif" alt="skysh running commands">
+      </figure>
+      <footer>
+        <a href="https://github.com/plaidsnowfrog/skysh" role="button" class="secondary">Repository</a>
+        <a href="https://github.com/plaidsnowfrog/skysh#readme" role="button" class="outline">README</a>
+      </footer>
+    </article>
+
+    <!-- 3. Door (Go package manager) -->
+    <article>
+      <header>
+        <h3>Door <small>&middot; package manager in Go</small></h3>
+      </header>
+      <p>An OS-independent package manager that streams package files over HTTP instead of bundling them. My first big project — currently being rebuilt.</p>
+      <figure>
+        <!-- Replace with: <img src="assets/door.png" alt="Door installing a package"> -->
+        <figcaption>Screenshot coming soon.</figcaption>
+      </figure>
+      <footer>
+        <a href="https://github.com/plaidsnowfrog/door" role="button" class="secondary">Repository</a>
+      </footer>
+    </article>
+
+    <!-- 4. Mini compiler -->
+    <article>
+      <header>
+        <h3>Mini compiler — hello world through the full pipeline </h3>
+      </header>
+      <p>A small compiler that takes a hello-world program through the whole pipeline: lexer &rarr; parser &rarr; IR &rarr; code generation &rarr; runnable binary.</p>
+      <figure>
+        <!-- Replace with: <video src="assets/compiler-demo.mp4" controls></video> or an <img> thumbnail -->
+        <figcaption>Demo recording coming soon.</figcaption>
+      </figure>
+      <footer>
+        <a href="https://github.com/placeholder/placeholder" role="button" class="secondary">Repository</a>
+        <a href="assets/placeholder.mp4" role="button" class="outline">Watch demo</a>
+      </footer>
+    </article>
+
+    <!-- 5. Open-source contributions -->
+    <article>
+      <header>
+        <h3>Open-source contributions</h3>
+      </header>
+      <p>Merged pull requests in projects I use and care about:</p>
+      <ul>
+        <li><a href="https://github.com/owner/repo/pull/1">placeholder #1
+        </a></li>
+        <li><a href="https://github.com/owner/repo/pull/2">placeholder #2
+        </a></li>
+      </ul>
+      <p><small>In progress, not yet merged: <a href="https://github.com/owner/repo/pull/3">placeholder #3</a></small></p>
+      <footer>
+        <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aplaidsnowfrog" role="button" class="secondary">All merged PRs on GitHub</a>
+      </footer>
+    </article>
+
+  </section>
+</main>
+
+<footer class="container">
+  <hr>
+  <small>Plain HTML + <a href="https://picocss.com">Pico.css</a> via CDN. Hosted on GitHub Pages.</small>
+</footer>
+
+</body>
+</html>
